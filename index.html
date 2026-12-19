@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نصيبك من مية النيل — كام متر مكعب في السنة؟</title>
+<meta name="description" content="حساب مباشر لنصيب الفرد من حصة مصر في مية النيل، سنة بسنة من 1960، والسنة اللي النصيب فيها نزل تحت حد الفقر المائي.">
+<style>
+  :root{
+    --ink:#0d1b2a; --ink-2:#3b4a5a; --line:#dde4ec; --bg:#f7f9fc; --card:#ffffff;
+    --water:#0b6e99; --water-2:#0a4f6e; --sand:#c8a15a; --red:#b3412c;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Naskh Arabic","Geeza Pro",Tahoma,system-ui,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  html[data-lang="en"] body{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 64px}
+  header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0 8px;gap:12px}
+  .brand{font-weight:700;font-size:15px;letter-spacing:.2px;color:var(--water-2)}
+  .brand .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--water);margin-inline-end:7px;vertical-align:middle}
+  button.lang{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+    padding:6px 14px;font-size:13px;cursor:pointer;font-family:inherit
+  }
+  button.lang:hover{border-color:var(--water);color:var(--water)}
+  .hero{padding:26px 0 6px}
+  .kicker{margin:0 0 6px;font-size:14px;color:var(--ink-2)}
+  .big{
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    font-variant-numeric:tabular-nums;line-height:1
+  }
+  .big .num{font-size:86px;font-weight:800;color:var(--water-2);letter-spacing:-1px}
+  .big .unit{font-size:22px;color:var(--ink-2);font-weight:600}
+  .hero .lede{margin:14px 0 0;font-size:19px;max-width:640px}
+  .hero .lede b{color:var(--water-2)}
+  .hero .note{margin:8px 0 0;font-size:13.5px;color:var(--ink-2)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .card .lab{font-size:12.5px;color:var(--ink-2);margin:0}
+  .card .val{font-size:26px;font-weight:700;margin:4px 0 0;font-variant-numeric:tabular-nums}
+  .card .sub{font-size:12.5px;color:var(--ink-2);margin:2px 0 0}
+  .card.hit .val{color:var(--red)}
+  .fixed{margin:24px 0 0;background:#eef4f8;border:1px solid #cfe0ea;border-radius:14px;padding:16px 18px;font-size:15.5px}
+  .fixed b{color:var(--water-2)}
+  section.chart{margin:30px 0 0}
+  h2{font-size:16px;margin:0 0 4px;font-weight:700}
+  .sub2{font-size:13px;color:var(--ink-2);margin:0 0 10px}
+  svg{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:14px;direction:ltr}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-2);margin:8px 2px 0}
+  .legend i{display:inline-block;width:16px;height:3px;border-radius:2px;margin-inline-end:6px;vertical-align:middle}
+  .picker{margin:30px 0 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .picker label{font-size:14px;color:var(--ink-2);display:block;margin:0 0 8px}
+  select{
+    font-family:inherit;font-size:16px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;color:var(--ink);min-width:160px
+  }
+  #birthout{margin:12px 0 0;font-size:16px;min-height:28px}
+  #birthout b{color:var(--water-2);font-variant-numeric:tabular-nums}
+  .limits{margin:30px 0 0;border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--ink-2)}
+  .limits h2{font-size:14px;color:var(--ink)}
+  .limits ul{margin:6px 0 0;padding-inline-start:20px}
+  .limits li{margin:4px 0}
+  .src{margin:16px 0 0;font-size:12.5px;color:var(--ink-2)}
+  .src a{color:var(--water)}
+  html[data-lang="ar"] .en{display:none}
+  html[data-lang="en"] .ar{display:none}
+  html[data-lang="en"] .en{display:revert}
+  @media (max-width:640px){
+    .big .num{font-size:64px}
+    .cards{grid-template-columns:1fr}
+    .hero .lede{font-size:17px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="brand"><span class="dot"></span><span class="ar">نصيبك من مية النيل</span><span class="en">Your share of the Nile</span></span>
+    <button class="lang" id="langbtn" type="button">English</button>
+  </header>
+
+  <section class="hero">
+    <p class="kicker ar">نصيب الفرد من حصة مصر من مية النيل — آخر رقم متاح (٢٠٢٥)</p>
+    <p class="kicker en">Per person share of Egypt's Nile water — latest available year (2025)</p>
+    <div class="big"><span class="num" id="share">&mdash;</span><span class="unit ar">متر مكعب في السنة</span><span class="unit en">cubic metres per year</span></div>
+    <p class="lede ar">يعني <b><span id="perday">&mdash;</span> لتر في اليوم</b> لكل مصري. في ١٩٦٠ كان النصيب <b>٢٠٦٣ م³</b> — والفرق مش في المية.</p>
+    <p class="lede en">That is <b><span id="perday-en">&mdash;</span> litres a day</b> for every Egyptian. In 1960 the share was <b>2,063 m³</b> — and the difference is not the water.</p>
+    <p class="note ar">الحساب على حصة النيل المتفق عليها بس (٥٥.٥ مليار م³ في السنة)، مقسومة على عدد السكان.</p>
+    <p class="note en">The calculation uses only the agreed Nile share (55.5 billion m³ a year) divided by population.</p>
+  </section>
+
+  <div class="cards">
+    <div class="card">
+      <p class="lab ar">النصيب سنة ١٩٦٠</p><p class="lab en">Share in 1960</p>
+      <p class="val">2,063 m³</p>
+      <p class="sub ar">٤.٤ ضعف النهاردة</p><p class="sub en">4.4× today's</p>
+    </div>
+    <div class="card hit">
+      <p class="lab ar">السنة اللي النصيب نزل تحت ١٠٠٠ م³</p><p class="lab en">Year the share fell below 1,000 m³</p>
+      <p class="val" id="y1000">&mdash;</p>
+      <p class="sub ar">حد الفقر المائي</p><p class="sub en">the water-poverty line</p>
+    </div>
+    <div class="card hit">
+      <p class="lab ar">السنة اللي نزل تحت ٥٠٠ م³</p><p class="lab en">Year it fell below 500 m³</p>
+      <p class="val" id="y500">&mdash;</p>
+      <p class="sub ar">حد الفقر المائي المطلق</p><p class="sub en">absolute water scarcity</p>
+    </div>
+  </div>
+
+  <p class="fixed ar">المية ما نقصتش. <b>٥٥.٥ مليار متر مكعب</b>، نفس الرقم من ١٩٥٩. اللي اتغير إن عدد الناس بقى <b>٤.٤ ضعف</b> — والنصيب بيقل كل يوم بحوالي <b><span id="daily">&mdash;</span> لتر</b> للفرد.</p>
+  <p class="fixed en">The water did not shrink. <b>55.5 billion cubic metres</b>, the same figure since 1959. What changed is the number of people: <b>4.4×</b> — and the share drops by about <b><span id="daily-en">&mdash;</span> litres</b> per person every day.</p>
+
+  <section class="chart">
+    <h2 class="ar">النصيب لكل مصري، ١٩٦٠ → ٢٠٥٠</h2>
+    <h2 class="en">Share per Egyptian, 1960 → 2050</h2>
+    <p class="sub2 ar">الخط المتصل: أرقام فعلية. المتقطع: إسقاط نموذجي مبني على نمو السكان، مش توقّع رسمي.</p>
+    <p class="sub2 en">Solid: actual figures. Dashed: a simple model projection from population growth, not an official forecast.</p>
+    <svg id="chart" viewBox="0 0 800 340" role="img" aria-label="Per person Nile water share, 1960 to 2050"></svg>
+    <div class="legend">
+      <span><i style="background:#0b6e99"></i><span class="ar">الفعلي</span><span class="en">Actual</span></span>
+      <span><i style="background:#7fb3c9;background-image:linear-gradient(90deg,#7fb3c9 50%,transparent 50%);background-size:8px 3px"></i><span class="ar">إسقاط نموذجي</span><span class="en">Model projection</span></span>
+      <span><i style="background:#b3412c"></i><span class="ar">١٠٠٠ و٥٠٠ م³</span><span class="en">1,000 and 500 m³</span></span>
+    </div>
+  </section>
+
+  <section class="picker">
+    <label for="birth" class="ar">اختار سنة ميلادك وشوف نصيبك ساعتها</label>
+    <label for="birth" class="en">Pick your birth year and see the share then</label>
+    <select id="birth"><option value="">—</option></select>
+    <p id="birthout"></p>
+  </section>
+
+  <section class="limits">
+    <h2 class="ar">حدود الحساب</h2>
+    <h2 class="en">What this does not cover</h2>
+    <ul class="ar">
+      <li>الحساب على حصة النيل المتفق عليها (٥٥.٥ مليار م³) بس. مش داخل فيه إعادة استخدام مياه الصرف، ولا المياه الجوفية، ولا التحلية — ولو دخلوا الرقم يطلع أعلى.</li>
+      <li>مصدر السكان البنك الدولي. تقديرات جهاز الإحصاء المحلي أقل شوية؛ لو استخدمتها النصيب يطلع حوالي ٥٢٠ م³ وعبور ٥٠٠ يتأخر شهور.</li>
+      <li>ده متوسط وطني. التوزيع الفعلي بين المحافظات والفلاح والمدينة مش متساوي.</li>
+      <li>الإسقاط لـ٢٠٥٠ مش توقّع رسمي: بيمد نمو آخر ١٠ سنين، وبنسخة أهدى بتبطّأ لـ١٪ في السنة.</li>
+    </ul>
+    <ul class="en">
+      <li>Only the agreed Nile share (55.5 billion m³) is counted. Reused drainage water, groundwater and desalination are not included — with them the figure is higher.</li>
+      <li>Population is the World Bank series. Egypt's own statistical agency publishes a lower count; on it the share is about 520 m³ and the 500 crossing moves later.</li>
+      <li>This is a national average. The real split between governorates, farm and city is not equal.</li>
+      <li>The 2050 line is not an official forecast: it extends the last ten years of growth, with a slower variant that eases to 1% a year.</li>
+    </ul>
+    <p class="src ar">المصادر: <a href="https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EG">البنك الدولي — عدد السكان</a> (آخر تحديث ١٦ ديسمبر ٢٠٢٦) · حصة النيل ٥٥.٥ مليار م³ (اتفاقية ١٩٥٩) · حدود ١٠٠٠ و٥٠٠ م³ هي مؤشرات فلكنمارك للفقر المائي.</p>
+    <p class="src en">Sources: <a href="https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EG">World Bank population</a> (updated 16 December 2026) · Nile share 55.5 billion m³ (1959 agreement) · the 1,000 and 500 m³ lines are the Falkenmark water-scarcity indicators.</p>
+  </section>
+
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
