@@ -4,12 +4,12 @@
 
 **اللايف:** https://shenoudaemad.github.io/nile-share/
 
-الصفحة بتفتح على رقم واحد: **٤٦٩ متر مكعب** للفرد في السنة (٢٠٢٥)، يعني حوالي ١٢٨٥ لتر في اليوم. وتحتيه الجملة اللي بتفسّر الرقم: المية ما نقصتش — حصة مصر ٥٥.٥ مليار متر مكعب، نفس الرقم من ١٩٥٩ — اللي اتغير إن عدد السكان بقى ٤.٤ ضعف.
+الصفحة بتفتح على رقم واحد: **٤٦٩ متر مكعب** للفرد في السنة (٢٠٢٥)، يعني حوالي ١٢٨٥ لتر في اليوم. وتحتيه الجملة اللي بتفسّر الرقم: الرقم الثابت هو توزيع اتفاقية ١٩٥٩ (٥٥.٥ مليار م³) مقسوم على عدد السكان — وده مش اللي كل واحد بياخده فعلاً، ومش قياس لمية اتغيرت. اللي اتغير إن عدد السكان بقى ٤.٤ ضعف.
 
 بعد كده الصفحة بتحسب من نفس البيانات:
 - السنة اللي النصيب نزل فيها تحت ١٠٠٠ م³ (حد الفقر المائي): **١٩٨٨**.
 - السنة اللي نزل فيها تحت ٥٠٠ م³ (الفقر المائي المطلق): **٢٠٢١**.
-- كل يوم بيعدّي النصيب بيقل بحوالي **٢٢ لتر** للفرد.
+- الرقم اليومي بينزل حوالي **٢٢ لتر** على مدى سنة بنمو ١.٧٣٪ — يعني نحو **٠.٠٦ لتر في اليوم الواحد** (مش ٢٢ لتر كل يوم).
 - رسم بياني ١٩٦٠ → ٢٠٥٠: الأرقام الفعلية بخط متصل، والإسقاط النموذجي بخط متقطع.
 - اختيار سنة الميلاد: نصيبك يوم ما اتولدت مقابل النهاردة.
 
@@ -23,7 +23,7 @@
 
 - **حصة النيل:** ٥٥.٥ مليار م³ في السنة، حصة مصر المتفق عليها في اتفاقية ١٩٥٩.
 - **عدد السكان:** البنك الدولي، مؤشر `SP.POP.TOTL` لمصر، ١٩٦٠–٢٠٢٥، آخر تحديث ١٦ ديسمبر ٢٠٢٦. الرقم في ٢٠٢٥: ١١٨٬٣٦٥٬٩٩٥.
-- **حدود ١٠٠٠ و٥٠٠ م³:** مؤشرات فلكنمارك للفقر المائي.
+- **حدود ١٠٠٠ و٥٠٠ م³:** مؤشرات فلكنمارك للفقر المائي، وبتتقارن عادةً بموارد المية المتجددة للفرد. هنا بنقارنها بحصة النيل المقسومة على السكان — تقدير تقريبي، مش قياس مباشر للفقر المائي.
 - **الإسقاط لـ٢٠٥٠:** مش توقّع رسمي. نسختين: نمو ثابت بمعدل آخر ١٠ سنين (١.٧٣٪ في السنة)، ونسخة أهدى بتبطّأ لـ١٪ في السنة. الناتج ٢٠٥٠ بين ٣٠٥ و٣٣٥ م³ للفرد.
 
 ## حدود لازم تتعرف
@@ -32,6 +32,7 @@
 - السكان من البنك الدولي. تقديرات جهاز الإحصاء المحلي أقل شوية (حوالي ١٠٧ مليون)؛ على أرقامه النصيب يطلع حوالي ٥٢٠ م³ وعبور ٥٠٠ يتأخر شهور.
 - ده متوسط وطني، والتوزيع الفعلي بين المحافظات والفلاح والمدينة مش متساوي.
 - الرقم بيتحدّث لما البنك الدولي ينزّل سنة جديدة؛ الصفحة مش بتعمل حساب للسنة الجارية.
+- الرقم مش استهلاك: ده توزيع الاتفاقية على السكان. استهلاك الفرد الفعلي (بيت وزراعة وصناعة) حكاية تانية، والتوزيع بين المحافظات مش متساوي.
 
 ## تشغيل محلي
 
@@ -71,12 +72,12 @@ python3 verify.py
 
 **Live:** https://shenoudaemad.github.io/nile-share/
 
-The page opens on one number: **469 cubic metres** per person per year (2025), about 1,285 litres a day. Under it sits the sentence that explains it: the water never shrank — Egypt's share is 55.5 billion m³, unchanged since 1959 — what changed is the population, now 4.4× larger.
+The page opens on one number: **469 cubic metres** per person per year (2025), about 1,285 litres a day. Under it sits the sentence that explains it: what is fixed is the 1959 agreement allocation (55.5 billion m³) divided by population — not what each person actually consumes, and not a measured series of water. What changed is the population, now 4.4× larger.
 
 Then it computes, from the same series:
 - the year the share fell below 1,000 m³ (water poverty): **1988**;
 - the year it fell below 500 m³ (absolute scarcity): **2021**;
-- the share drops about **22 litres** per person every day;
+- the daily figure falls about **22 litres over a year** at 1.73% growth — about **0.06 litres a day**, not 22 litres a day;
 - a 1960 → 2050 chart: actual figures solid, model projection dashed;
 - a birth-year picker: the share the year you were born versus today.
 
@@ -90,7 +91,7 @@ share (m³/yr) = 55.5 billion ÷ population
 
 - **Nile share:** 55.5 billion m³ a year, Egypt's allocation under the 1959 agreement.
 - **Population:** World Bank `SP.POP.TOTL` for Egypt, 1960–2025, updated 16 December 2026. 2025 figure: 118,365,995.
-- **The 1,000 and 500 m³ lines:** the Falkenmark water-scarcity indicators.
+- **The 1,000 and 500 m³ lines:** the Falkenmark water-scarcity indicators, normally compared against renewable water per person. Here they are compared against the Nile allocation divided by population — an approximation, not a direct measurement of scarcity.
 - **The 2050 line:** not an official forecast. Two variants — constant growth at the last ten years' rate (1.73% a year), and a slower one easing to 1% a year. Result for 2050: between 305 and 335 m³ per person.
 
 ## Limits
@@ -99,6 +100,7 @@ share (m³/yr) = 55.5 billion ÷ population
 - Population is the World Bank series. Egypt's own statistics agency publishes a lower count (about 107 million); on that basis the share is about 520 m³ and the 500 crossing comes later.
 - This is a national average; the real split between governorates, farm and city is not equal.
 - The number moves when the World Bank publishes a new year; the page does not estimate the current year.
+- This is an allocation, not consumption: it is the agreement share divided by population, not what a person uses at home, on a farm or in a factory.
 
 ## Run it locally
 

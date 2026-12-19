@@ -75,7 +75,10 @@ def summary(data):
         "cross_1000": crossing(rows, 1000),
         "cross_500": crossing(rows, 500),
         "growth": g,
-        "daily_drop_litres": today * g / 365 * 1000,
+        "litres_per_day": today * 1000 / 365,
+        # Drop of the litres-per-day figure over one year of growth, and per day.
+        "daily_figure_drop_per_year": today * 1000 / 365 * g,
+        "daily_figure_drop_per_day": today * 1000 / 365 * g / 365,
         "pop_ratio": rows[-1][1] / rows[0][1],
         "proj_2050_a": a[-1][2],
         "proj_2050_b": b[-1][2],
@@ -91,6 +94,8 @@ if __name__ == "__main__":
     print("crosses 1000     %.2f -> year %d" % (s["cross_1000"], math.floor(s["cross_1000"])))
     print("crosses 500      %.2f -> year %d" % (s["cross_500"], math.floor(s["cross_500"])))
     print("growth           %.4f /yr" % s["growth"])
-    print("daily drop       %.1f litres" % s["daily_drop_litres"])
+    print("litres/day       %.0f" % s["litres_per_day"])
+    print("daily figure drop %.1f litres over a year, %.3f litres per day"
+          % (s["daily_figure_drop_per_year"], s["daily_figure_drop_per_day"]))
     print("pop ratio        %.2fx" % s["pop_ratio"])
     print("2050 projection  %.0f m3 (constant) / %.0f m3 (slowing)" % (s["proj_2050_a"], s["proj_2050_b"]))

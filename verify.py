@@ -46,7 +46,10 @@ check("1960 share is 2,063 m3 (2000-2100)", 2000 <= s["share_first"] <= 2100, "%
 check("litres per day is 1,285 (1250-1320)", 1250 <= s["litres_per_day"] <= 1320, "%.0f" % s["litres_per_day"])
 check("crosses 1,000 m3 in 1988", math.floor(s["cross_1000"]) == 1988, "%.2f" % s["cross_1000"])
 check("crosses 500 m3 in 2021", math.floor(s["cross_500"]) == 2021, "%.2f" % s["cross_500"])
-check("daily drop is 22 litres (20-24)", 20 <= s["daily_drop_litres"] <= 24, "%.1f" % s["daily_drop_litres"])
+check("daily figure falls 22 litres over a year (20-24)",
+      20 <= s["daily_figure_drop_per_year"] <= 24, "%.1f" % s["daily_figure_drop_per_year"])
+check("daily figure falls 0.06 litres per day (0.055-0.065)",
+      0.055 <= s["daily_figure_drop_per_day"] <= 0.065, "%.4f" % s["daily_figure_drop_per_day"])
 check("population grew 4.4x (4.3-4.5)", 4.3 <= s["pop_ratio"] <= 4.5, "%.2f" % s["pop_ratio"])
 check("2050 projection 305-335 m3", 300 <= s["proj_2050_a"] <= 340 and 300 <= s["proj_2050_b"] <= 340,
       "%.0f / %.0f" % (s["proj_2050_a"], s["proj_2050_b"]))
@@ -75,6 +78,14 @@ check("every id app.js needs exists in the page", not missing_ids, str(missing_i
 
 # ---------- wording ----------
 check("no safety claim in the page", "آمن" not in html and not re.search(r'\bsafe\b', html, re.I))
+check("no claim that the daily figure drops 22 litres every day",
+      "بيقل كل يوم" not in html and "drops by about" not in html)
+check("page says the allocation is not actual consumption",
+      "مش اللي كل واحد بياخده فعلاً" in html and "not what each person actually consumes" in html)
+check("page says the thresholds are compared to this proxy",
+      "مش قياس مباشر للفقر المائي" in html and "not a direct measurement of scarcity" in html)
+check("README says the thresholds are compared to this proxy",
+      "مش قياس مباشر للفقر المائي" in readme and "not a direct measurement of scarcity" in readme)
 check("projection labelled as a model, not a forecast",
       "إسقاط نموذجي" in html and "not an official forecast" in html)
 

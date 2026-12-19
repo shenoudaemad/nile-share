@@ -48,14 +48,20 @@
 
   var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
   var today = last.share;
-  var dailyDrop = (today * g) / 365 * 1000; // litres per person per day
+  // The daily figure (litres per person per day) falls by this much over one
+  // year of population growth, and by the per-day figure below within a day.
+  var litresPerDay = (today * 1000) / 365;
+  var perYearDrop = litresPerDay * g;        // litres/day lost over a year
+  var perDayDrop = perYearDrop / 365;        // litres/day lost per day
 
   // ---- headline numbers -------------------------------------------------
   document.getElementById("share").textContent = fmt(today);
-  document.getElementById("perday").textContent = fmt(today * 1000 / 365);
-  document.getElementById("perday-en").textContent = fmt(today * 1000 / 365);
-  document.getElementById("daily").textContent = fmt(dailyDrop);
-  document.getElementById("daily-en").textContent = fmt(dailyDrop);
+  document.getElementById("perday").textContent = fmt(litresPerDay);
+  document.getElementById("perday-en").textContent = fmt(litresPerDay);
+  document.getElementById("peryear").textContent = fmt(perYearDrop);
+  document.getElementById("peryear-en").textContent = fmt(perYearDrop);
+  document.getElementById("perdaydrop").textContent = perDayDrop.toFixed(2);
+  document.getElementById("perdaydrop-en").textContent = perDayDrop.toFixed(2);
 
   var c1000 = crossing(1000), c500 = crossing(500);
   document.getElementById("y1000").textContent = Math.floor(c1000);
@@ -151,7 +157,8 @@
 
   // expose for verification
   window.__nile = {
-    today: today, dailyDrop: dailyDrop, c1000: c1000, c500: c500,
+    today: today, litresPerDay: litresPerDay, perYearDrop: perYearDrop,
+    perDayDrop: perDayDrop, c1000: c1000, c500: c500,
     projA2050: projA[projA.length - 1].share, projB2050: projB[projB.length - 1].share,
     growth: g, first: first.share
   };

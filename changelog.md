@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.1 — 19 December 2026
+
+- Corrected a units error. The page said the share "drops about 22 litres a day"; 22 litres is how far the litres-per-day figure falls **over a year** at 1.73% population growth. The per-day figure is about 0.06 litres. Fixed in Arabic, English, the README and the checks.
+- Made the claim precise: the constant is the 1959 agreement allocation divided by population — not what each person actually consumes, and not a measured series of water. The 1,000 and 500 m³ thresholds are now described as compared against this proxy, not as a direct scarcity measurement.
+- `verify.py` now checks both numbers and fails if the old wording returns (36 checks).
+
 ## v1.0.0 — 19 December 2026
 
 - First release.
