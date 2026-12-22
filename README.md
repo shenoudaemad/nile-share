@@ -15,6 +15,19 @@
 
 الصفحة عربي وإنجليزي، زرار واحد بيقلب اللغة والاتجاه. مفيش أي API ولا مفتاح ولا شبكة: البيانات ملف JS جوّه الريبو.
 
+## الصور
+
+![nile-share live page, Arabic](assets/nile-share-live-ar.png)
+*الصفحة الحية: ٤٦٩ متر مكعب للفرد في ٢٠٢٥.*
+
+![nile-share birth year, Arabic](assets/nile-share-birth-year-ar.png)
+*الأداة شغالة: اختيار سنة الميلاد — سنة ١٩٩٠ كان النصيب ٩٥٠ م³، والنهاردة ٤٦٩ م³.*
+
+![nile-share chart](assets/nile-share-chart.png)
+*رسم بياني من نفس أرقام `data.js`: النصيب للفرد ١٩٦٠ → ٢٠٥٠ مع خطي الفقر المائي والإسقاطين.*
+
+*Screenshots of the live page and the birth-year tool, plus a chart drawn from the same `data.js` numbers.*
+
 ## طريقة الحساب
 
 ```
